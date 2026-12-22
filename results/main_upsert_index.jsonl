@@ -1,0 +1,1 @@
+{"method": "upsert", "embedded": 50, "seconds": 3.54, "chunks": 140, "stale_chunks": 60, "stale_docs": 20}

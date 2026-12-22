@@ -1,0 +1,1 @@
+{"method": "upsert_prompt", "embedded": 50, "seconds": 2.41, "chunks": 140, "stale_chunks": 60, "stale_docs": 20}

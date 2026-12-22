@@ -1,0 +1,9 @@
+[project]
+name = "rag-refresh"
+version = "0.1.0"
+description = "Which ways of refreshing a RAG index stop an agent giving old answers? Measured on made-up documents."
+requires-python = ">=3.12"
+dependencies = ["langgraph>=1.3.5", "langchain-ollama>=1.2.0", "qdrant-client>=1.15.0"]
+
+[dependency-groups]
+dev = ["pytest>=9.2.0"]
